@@ -1,0 +1,7 @@
+*.beam
+*.ez
+/build
+erl_crash.dump
+
+claude.md
+DEVELOPMENT_CONTEXT.md
